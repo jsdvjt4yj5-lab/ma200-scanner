@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T05:40:40.612456+00:00",
+  "generated_at": "2026-12-10T08:34:53.079977+00:00",
   "threshold_pct": 5.0,
   "universe_size": 518,
   "matches": [
@@ -148,11 +148,11 @@
       "pct_diff": -0.2,
       "position": "below",
       "week52_high": 72.89,
-      "week52_high_date": "2026-02-27",
+      "week52_high_date": "2026-02-12",
       "week52_low": 47.24,
       "week52_low_date": "2026-10-15",
-      "avwap_from_high": 60.82,
-      "avwap_from_high_diff_pct": 1.56,
+      "avwap_from_high": 61.15,
+      "avwap_from_high_diff_pct": 1.01,
       "avwap_from_low": 57.58,
       "avwap_from_low_diff_pct": 7.28
     },
