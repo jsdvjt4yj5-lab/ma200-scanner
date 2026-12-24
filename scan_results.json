@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T20:38:11.943641+00:00",
+  "generated_at": "2026-12-24T23:46:38.698386+00:00",
   "threshold_pct": 5.0,
   "universe_size": 518,
   "matches": [
@@ -34,8 +34,8 @@
       "week52_low_date": "2026-10-02",
       "avwap_from_high": 84.98,
       "avwap_from_high_diff_pct": -0.74,
-      "avwap_from_low": 80.02,
-      "avwap_from_low_diff_pct": 5.41
+      "avwap_from_low": 80.03,
+      "avwap_from_low_diff_pct": 5.4
     },
     {
       "symbol": "SYY",
@@ -117,10 +117,10 @@
       "week52_high_date": "2026-11-04",
       "week52_low": 34.63,
       "week52_low_date": "2026-05-20",
-      "avwap_from_high": 43.28,
-      "avwap_from_high_diff_pct": -4.37,
+      "avwap_from_high": 43.27,
+      "avwap_from_high_diff_pct": -4.34,
       "avwap_from_low": 42.62,
-      "avwap_from_low_diff_pct": -2.89
+      "avwap_from_low_diff_pct": -2.88
     },
     {
       "symbol": "CMS",
@@ -153,7 +153,7 @@
       "week52_low_date": "2026-03-27",
       "avwap_from_high": 101.19,
       "avwap_from_high_diff_pct": 0.56,
-      "avwap_from_low": 102.0,
+      "avwap_from_low": 101.99,
       "avwap_from_low_diff_pct": -0.23
     },
     {
@@ -168,10 +168,10 @@
       "week52_high_date": "2026-07-07",
       "week52_low": 118.57,
       "week52_low_date": "2026-09-29",
-      "avwap_from_high": 133.31,
-      "avwap_from_high_diff_pct": 3.36,
-      "avwap_from_low": 131.59,
-      "avwap_from_low_diff_pct": 4.71
+      "avwap_from_high": 133.32,
+      "avwap_from_high_diff_pct": 3.35,
+      "avwap_from_low": 131.61,
+      "avwap_from_low_diff_pct": 4.69
     },
     {
       "symbol": "ECHO",
@@ -219,8 +219,8 @@
       "week52_high_date": "2026-11-02",
       "week52_low": 64.13,
       "week52_low_date": "2026-03-19",
-      "avwap_from_high": 82.76,
-      "avwap_from_high_diff_pct": -4.77,
+      "avwap_from_high": 82.74,
+      "avwap_from_high_diff_pct": -4.75,
       "avwap_from_low": 79.76,
       "avwap_from_low_diff_pct": -1.19
     },
@@ -307,7 +307,7 @@
       "avwap_from_high": 13.18,
       "avwap_from_high_diff_pct": -3.25,
       "avwap_from_low": 13.09,
-      "avwap_from_low_diff_pct": -2.6
+      "avwap_from_low_diff_pct": -2.59
     },
     {
       "symbol": "JCI",
@@ -323,7 +323,7 @@
       "week52_low_date": "2026-01-06",
       "avwap_from_high": 142.43,
       "avwap_from_high_diff_pct": -0.04,
-      "avwap_from_low": 137.48,
+      "avwap_from_low": 137.49,
       "avwap_from_low_diff_pct": 3.55
     },
     {
@@ -440,8 +440,8 @@
       "week52_high_date": "2026-11-10",
       "week52_low": 21.81,
       "week52_low_date": "2026-03-27",
-      "avwap_from_high": 33.17,
-      "avwap_from_high_diff_pct": -5.36,
+      "avwap_from_high": 33.15,
+      "avwap_from_high_diff_pct": -5.31,
       "avwap_from_low": 31.4,
       "avwap_from_low_diff_pct": -0.04
     },
@@ -593,10 +593,10 @@
       "week52_high_date": "2026-08-25",
       "week52_low": 88.33,
       "week52_low_date": "2026-07-17",
-      "avwap_from_high": 115.05,
-      "avwap_from_high_diff_pct": -5.53,
+      "avwap_from_high": 115.04,
+      "avwap_from_high_diff_pct": -5.52,
       "avwap_from_low": 112.87,
-      "avwap_from_low_diff_pct": -3.71
+      "avwap_from_low_diff_pct": -3.7
     },
     {
       "symbol": "BNY",
@@ -629,7 +629,7 @@
       "week52_low_date": "2026-11-05",
       "avwap_from_high": 148.46,
       "avwap_from_high_diff_pct": 0.19,
-      "avwap_from_low": 129.1,
+      "avwap_from_low": 129.11,
       "avwap_from_low_diff_pct": 15.21
     },
     {
@@ -695,8 +695,8 @@
       "week52_high_date": "2026-08-28",
       "week52_low": 21.34,
       "week52_low_date": "2026-04-07",
-      "avwap_from_high": 28.97,
-      "avwap_from_high_diff_pct": -2.3,
+      "avwap_from_high": 28.96,
+      "avwap_from_high_diff_pct": -2.29,
       "avwap_from_low": 28.11,
       "avwap_from_low_diff_pct": 0.68
     },
@@ -763,9 +763,9 @@
       "week52_high_date": "2026-07-28",
       "week52_low": 265.65,
       "week52_low_date": "2026-10-05",
-      "avwap_from_high": 315.68,
-      "avwap_from_high_diff_pct": 4.16,
-      "avwap_from_low": 314.04,
+      "avwap_from_high": 315.69,
+      "avwap_from_high_diff_pct": 4.15,
+      "avwap_from_low": 314.05,
       "avwap_from_low_diff_pct": 4.7
     },
     {
@@ -865,10 +865,10 @@
       "week52_high_date": "2026-08-06",
       "week52_low": 183.39,
       "week52_low_date": "2026-10-23",
-      "avwap_from_high": 228.61,
-      "avwap_from_high_diff_pct": 9.29,
-      "avwap_from_low": 216.78,
-      "avwap_from_low_diff_pct": 15.25
+      "avwap_from_high": 228.62,
+      "avwap_from_high_diff_pct": 9.28,
+      "avwap_from_low": 216.79,
+      "avwap_from_low_diff_pct": 15.24
     },
     {
       "symbol": "CBRE",
@@ -884,8 +884,8 @@
       "week52_low_date": "2026-10-26",
       "avwap_from_high": 137.63,
       "avwap_from_high_diff_pct": 1.58,
-      "avwap_from_low": 133.57,
-      "avwap_from_low_diff_pct": 4.67
+      "avwap_from_low": 133.59,
+      "avwap_from_low_diff_pct": 4.65
     },
     {
       "symbol": "DASH",
@@ -987,7 +987,7 @@
       "avwap_from_high": 61.1,
       "avwap_from_high_diff_pct": 2.51,
       "avwap_from_low": 58.68,
-      "avwap_from_low_diff_pct": 6.74
+      "avwap_from_low_diff_pct": 6.73
     },
     {
       "symbol": "PEP",
@@ -1035,7 +1035,7 @@
       "week52_high_date": "2026-06-26",
       "week52_low": 95.23,
       "week52_low_date": "2026-01-05",
-      "avwap_from_high": 107.54,
+      "avwap_from_high": 107.55,
       "avwap_from_high_diff_pct": 2.03,
       "avwap_from_low": 106.94,
       "avwap_from_low_diff_pct": 2.61
@@ -1137,7 +1137,7 @@
       "week52_high_date": "2026-07-28",
       "week52_low": 95.36,
       "week52_low_date": "2026-01-02",
-      "avwap_from_high": 112.01,
+      "avwap_from_high": 112.0,
       "avwap_from_high_diff_pct": -1.43,
       "avwap_from_low": 110.85,
       "avwap_from_low_diff_pct": -0.4
@@ -1360,7 +1360,7 @@
       "week52_low_date": "2026-10-01",
       "avwap_from_high": 325.65,
       "avwap_from_high_diff_pct": 2.07,
-      "avwap_from_low": 327.84,
+      "avwap_from_low": 327.85,
       "avwap_from_low_diff_pct": 1.39
     },
     {
@@ -1392,7 +1392,7 @@
       "week52_high_date": "2026-10-30",
       "week52_low": 115.22,
       "week52_low_date": "2026-01-07",
-      "avwap_from_high": 161.71,
+      "avwap_from_high": 161.7,
       "avwap_from_high_diff_pct": -0.96,
       "avwap_from_low": 151.82,
       "avwap_from_low_diff_pct": 5.5
@@ -1427,7 +1427,7 @@
       "week52_low": 196.75,
       "week52_low_date": "2026-01-05",
       "avwap_from_high": 264.79,
-      "avwap_from_high_diff_pct": -2.66,
+      "avwap_from_high_diff_pct": -2.65,
       "avwap_from_low": 245.05,
       "avwap_from_low_diff_pct": 5.19
     },
@@ -1446,7 +1446,7 @@
       "avwap_from_high": 42.89,
       "avwap_from_high_diff_pct": 1.78,
       "avwap_from_low": 42.65,
-      "avwap_from_low_diff_pct": 2.34
+      "avwap_from_low_diff_pct": 2.33
     },
     {
       "symbol": "MLM",
@@ -1460,10 +1460,10 @@
       "week52_high_date": "2026-02-10",
       "week52_low": 464.2,
       "week52_low_date": "2026-10-14",
-      "avwap_from_high": 554.07,
+      "avwap_from_high": 554.08,
       "avwap_from_high_diff_pct": 2.16,
-      "avwap_from_low": 530.36,
-      "avwap_from_low_diff_pct": 6.73
+      "avwap_from_low": 530.38,
+      "avwap_from_low_diff_pct": 6.72
     },
     {
       "symbol": "AME",
@@ -1547,8 +1547,8 @@
       "week52_low_date": "2026-09-28",
       "avwap_from_high": 68.36,
       "avwap_from_high_diff_pct": 2.85,
-      "avwap_from_low": 68.15,
-      "avwap_from_low_diff_pct": 3.17
+      "avwap_from_low": 68.16,
+      "avwap_from_low_diff_pct": 3.16
     },
     {
       "symbol": "IT",
@@ -1579,7 +1579,7 @@
       "week52_high_date": "2026-06-15",
       "week52_low": 160.91,
       "week52_low_date": "2026-03-19",
-      "avwap_from_high": 235.61,
+      "avwap_from_high": 235.6,
       "avwap_from_high_diff_pct": -5.45,
       "avwap_from_low": 230.38,
       "avwap_from_low_diff_pct": -3.31
@@ -1616,7 +1616,7 @@
       "avwap_from_high": 18.8,
       "avwap_from_high_diff_pct": -1.85,
       "avwap_from_low": 16.86,
-      "avwap_from_low_diff_pct": 9.44
+      "avwap_from_low_diff_pct": 9.43
     },
     {
       "symbol": "EVRG",
@@ -1783,10 +1783,10 @@
       "week52_high_date": "2026-02-13",
       "week52_low": 2730.65,
       "week52_low_date": "2026-10-05",
-      "avwap_from_high": 3154.31,
+      "avwap_from_high": 3154.28,
       "avwap_from_high_diff_pct": -3.15,
-      "avwap_from_low": 3124.65,
-      "avwap_from_low_diff_pct": -2.23
+      "avwap_from_low": 3124.55,
+      "avwap_from_low_diff_pct": -2.22
     },
     {
       "symbol": "DLR",
@@ -1800,7 +1800,7 @@
       "week52_high_date": "2026-07-24",
       "week52_low": 147.33,
       "week52_low_date": "2026-01-08",
-      "avwap_from_high": 178.6,
+      "avwap_from_high": 178.59,
       "avwap_from_high_diff_pct": -2.21,
       "avwap_from_low": 178.15,
       "avwap_from_low_diff_pct": -1.96
@@ -1817,8 +1817,8 @@
       "week52_high_date": "2026-08-27",
       "week52_low": 114.2,
       "week52_low_date": "2026-03-09",
-      "avwap_from_high": 170.75,
-      "avwap_from_high_diff_pct": -6.98,
+      "avwap_from_high": 170.71,
+      "avwap_from_high_diff_pct": -6.96,
       "avwap_from_low": 162.9,
       "avwap_from_low_diff_pct": -2.5
     },
@@ -1902,8 +1902,8 @@
       "week52_high_date": "2026-11-05",
       "week52_low": 66.02,
       "week52_low_date": "2026-03-27",
-      "avwap_from_high": 95.6,
-      "avwap_from_high_diff_pct": -3.58,
+      "avwap_from_high": 95.59,
+      "avwap_from_high_diff_pct": -3.57,
       "avwap_from_low": 89.87,
       "avwap_from_low_diff_pct": 2.57
     },
@@ -1919,7 +1919,7 @@
       "week52_high_date": "2026-05-06",
       "week52_low": 408.15,
       "week52_low_date": "2026-01-08",
-      "avwap_from_high": 648.7,
+      "avwap_from_high": 648.71,
       "avwap_from_high_diff_pct": 2.95,
       "avwap_from_low": 619.26,
       "avwap_from_low_diff_pct": 7.85
@@ -1987,10 +1987,10 @@
       "week52_high_date": "2026-03-02",
       "week52_low": 231.26,
       "week52_low_date": "2026-10-08",
-      "avwap_from_high": 286.23,
+      "avwap_from_high": 286.22,
       "avwap_from_high_diff_pct": -4.01,
-      "avwap_from_low": 259.28,
-      "avwap_from_low_diff_pct": 5.97
+      "avwap_from_low": 259.3,
+      "avwap_from_low_diff_pct": 5.96
     },
     {
       "symbol": "PCG",
@@ -2007,7 +2007,7 @@
       "avwap_from_high": 15.25,
       "avwap_from_high_diff_pct": -1.6,
       "avwap_from_low": 13.5,
-      "avwap_from_low_diff_pct": 11.21
+      "avwap_from_low_diff_pct": 11.18
     },
     {
       "symbol": "D",
@@ -2175,7 +2175,7 @@
       "week52_low": 21.99,
       "week52_low_date": "2026-10-05",
       "avwap_from_high": 25.11,
-      "avwap_from_high_diff_pct": -4.08,
+      "avwap_from_high_diff_pct": -4.07,
       "avwap_from_low": 23.63,
       "avwap_from_low_diff_pct": 1.96
     },
@@ -2276,8 +2276,8 @@
       "week52_high_date": "2026-10-30",
       "week52_low": 33.33,
       "week52_low_date": "2026-01-07",
-      "avwap_from_high": 42.69,
-      "avwap_from_high_diff_pct": 2.1,
+      "avwap_from_high": 42.7,
+      "avwap_from_high_diff_pct": 2.09,
       "avwap_from_low": 44.53,
       "avwap_from_low_diff_pct": -2.1
     },
@@ -2397,8 +2397,8 @@
       "week52_low_date": "2026-10-08",
       "avwap_from_high": 70.96,
       "avwap_from_high_diff_pct": -6.19,
-      "avwap_from_low": 64.13,
-      "avwap_from_low_diff_pct": 3.8
+      "avwap_from_low": 64.14,
+      "avwap_from_low_diff_pct": 3.79
     },
     {
       "symbol": "ITW",
@@ -2466,7 +2466,7 @@
       "avwap_from_high": 34.84,
       "avwap_from_high_diff_pct": -3.96,
       "avwap_from_low": 34.13,
-      "avwap_from_low_diff_pct": -1.96
+      "avwap_from_low_diff_pct": -1.95
     },
     {
       "symbol": "MDLZ",
@@ -2480,10 +2480,10 @@
       "week52_high_date": "2026-11-16",
       "week52_low": 49.9,
       "week52_low_date": "2026-01-08",
-      "avwap_from_high": 65.24,
-      "avwap_from_high_diff_pct": -2.07,
-      "avwap_from_low": 60.13,
-      "avwap_from_low_diff_pct": 6.25
+      "avwap_from_high": 65.22,
+      "avwap_from_high_diff_pct": -2.04,
+      "avwap_from_low": 60.14,
+      "avwap_from_low_diff_pct": 6.24
     },
     {
       "symbol": "PPG",
@@ -2500,7 +2500,7 @@
       "avwap_from_high": 112.03,
       "avwap_from_high_diff_pct": 4.42,
       "avwap_from_low": 111.8,
-      "avwap_from_low_diff_pct": 4.64
+      "avwap_from_low_diff_pct": 4.63
     },
     {
       "symbol": "DUK",
@@ -2514,10 +2514,10 @@
       "week52_high_date": "2026-12-07",
       "week52_low": 111.22,
       "week52_low_date": "2026-01-05",
-      "avwap_from_high": 126.95,
-      "avwap_from_high_diff_pct": 1.72,
-      "avwap_from_low": 122.84,
-      "avwap_from_low_diff_pct": 5.13
+      "avwap_from_high": 126.97,
+      "avwap_from_high_diff_pct": 1.71,
+      "avwap_from_low": 122.85,
+      "avwap_from_low_diff_pct": 5.12
     },
     {
       "symbol": "NSC",
@@ -2531,9 +2531,9 @@
       "week52_high_date": "2026-07-23",
       "week52_low": 273.18,
       "week52_low_date": "2026-01-20",
-      "avwap_from_high": 328.57,
+      "avwap_from_high": 328.58,
       "avwap_from_high_diff_pct": 1.18,
-      "avwap_from_low": 313.66,
+      "avwap_from_low": 313.67,
       "avwap_from_low_diff_pct": 5.99
     },
     {
@@ -2584,7 +2584,7 @@
       "week52_low_date": "2026-12-16",
       "avwap_from_high": 270.88,
       "avwap_from_high_diff_pct": -2.28,
-      "avwap_from_low": 255.78,
+      "avwap_from_low": 255.79,
       "avwap_from_low_diff_pct": 3.49
     },
     {
@@ -2617,7 +2617,7 @@
       "week52_low": 56.81,
       "week52_low_date": "2026-01-06",
       "avwap_from_high": 71.11,
-      "avwap_from_high_diff_pct": 5.21,
+      "avwap_from_high_diff_pct": 5.2,
       "avwap_from_low": 70.29,
       "avwap_from_low_diff_pct": 6.42
     },
@@ -2650,7 +2650,7 @@
       "week52_high_date": "2026-02-13",
       "week52_low": 288.53,
       "week52_low_date": "2026-06-02",
-      "avwap_from_high": 331.26,
+      "avwap_from_high": 331.27,
       "avwap_from_high_diff_pct": 4.7,
       "avwap_from_low": 335.48,
       "avwap_from_low_diff_pct": 3.38
@@ -2686,7 +2686,7 @@
       "week52_low_date": "2026-01-02",
       "avwap_from_high": 231.12,
       "avwap_from_high_diff_pct": 0.13,
-      "avwap_from_low": 215.33,
+      "avwap_from_low": 215.34,
       "avwap_from_low_diff_pct": 7.47
     },
     {
@@ -2703,7 +2703,7 @@
       "week52_low_date": "2026-01-20",
       "avwap_from_high": 290.34,
       "avwap_from_high_diff_pct": -0.08,
-      "avwap_from_low": 270.15,
+      "avwap_from_low": 270.16,
       "avwap_from_low_diff_pct": 7.38
     },
     {
