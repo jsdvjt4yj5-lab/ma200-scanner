@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T20:31:35.783405+00:00",
+  "generated_at": "2026-12-25T23:33:41.320414+00:00",
   "threshold_pct": 5.0,
   "universe_size": 518,
   "matches": [
@@ -964,11 +964,11 @@
       "pct_diff": 1.78,
       "position": "above",
       "week52_high": 72.89,
-      "week52_high_date": "2026-02-27",
+      "week52_high_date": "2026-02-12",
       "week52_low": 47.24,
       "week52_low_date": "2026-10-15",
-      "avwap_from_high": 60.81,
-      "avwap_from_high_diff_pct": 2.99,
+      "avwap_from_high": 61.1,
+      "avwap_from_high_diff_pct": 2.51,
       "avwap_from_low": 58.68,
       "avwap_from_low_diff_pct": 6.73
     },
@@ -1476,11 +1476,11 @@
       "week52_high": 260.42,
       "week52_high_date": "2026-08-13",
       "week52_low": 203.89,
-      "week52_low_date": "2025-12-31",
+      "week52_low_date": "2026-01-02",
       "avwap_from_high": 239.75,
       "avwap_from_high_diff_pct": 0.71,
-      "avwap_from_low": 232.87,
-      "avwap_from_low_diff_pct": 3.68
+      "avwap_from_low": 232.94,
+      "avwap_from_low_diff_pct": 3.65
     },
     {
       "symbol": "RL",
