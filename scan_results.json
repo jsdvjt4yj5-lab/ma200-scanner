@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T23:46:38.698386+00:00",
+  "generated_at": "2026-12-25T20:31:35.783405+00:00",
   "threshold_pct": 5.0,
   "universe_size": 518,
   "matches": [
@@ -735,23 +735,6 @@
       "avwap_from_low_diff_pct": 0.5
     },
     {
-      "symbol": "PM",
-      "name": "Philip Morris International",
-      "index": "S&P 500",
-      "last_close": 184.37,
-      "ma200": 182.12,
-      "pct_diff": 1.23,
-      "position": "above",
-      "week52_high": 214.35,
-      "week52_high_date": "2026-10-30",
-      "week52_low": 149.1,
-      "week52_low_date": "2026-04-01",
-      "avwap_from_high": 188.18,
-      "avwap_from_high_diff_pct": -2.03,
-      "avwap_from_low": 183.38,
-      "avwap_from_low_diff_pct": 0.54
-    },
-    {
       "symbol": "AON",
       "name": "Aon plc",
       "index": "S&P 500",
@@ -981,11 +964,11 @@
       "pct_diff": 1.78,
       "position": "above",
       "week52_high": 72.89,
-      "week52_high_date": "2026-02-12",
+      "week52_high_date": "2026-02-27",
       "week52_low": 47.24,
       "week52_low_date": "2026-10-15",
-      "avwap_from_high": 61.1,
-      "avwap_from_high_diff_pct": 2.51,
+      "avwap_from_high": 60.81,
+      "avwap_from_high_diff_pct": 2.99,
       "avwap_from_low": 58.68,
       "avwap_from_low_diff_pct": 6.73
     },
@@ -1107,6 +1090,23 @@
       "avwap_from_high_diff_pct": -0.82,
       "avwap_from_low": 101.96,
       "avwap_from_low_diff_pct": 1.36
+    },
+    {
+      "symbol": "PM",
+      "name": "Philip Morris International",
+      "index": "S&P 500",
+      "last_close": 184.37,
+      "ma200": 180.55,
+      "pct_diff": 2.12,
+      "position": "above",
+      "week52_high": 212.48,
+      "week52_high_date": "2026-10-30",
+      "week52_low": 147.81,
+      "week52_low_date": "2026-04-01",
+      "avwap_from_high": 186.56,
+      "avwap_from_high_diff_pct": -1.17,
+      "avwap_from_low": 181.79,
+      "avwap_from_low_diff_pct": 1.42
     },
     {
       "symbol": "PRU",
