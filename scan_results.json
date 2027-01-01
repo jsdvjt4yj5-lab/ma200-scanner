@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T00:56:13.004228+00:00",
+  "generated_at": "2027-01-01T21:41:07.197351+00:00",
   "threshold_pct": 5.0,
   "universe_size": 518,
   "matches": [
@@ -19,6 +19,23 @@
       "avwap_from_high_diff_pct": 2.82,
       "avwap_from_low": 314.42,
       "avwap_from_low_diff_pct": 3.29
+    },
+    {
+      "symbol": "DE",
+      "name": "Deere & Company",
+      "index": "S&P 500",
+      "last_close": 615.51,
+      "ma200": 615.73,
+      "pct_diff": -0.04,
+      "position": "below",
+      "week52_high": 717.55,
+      "week52_high_date": "2026-09-23",
+      "week52_low": 454.08,
+      "week52_low_date": "2026-01-02",
+      "avwap_from_high": 649.81,
+      "avwap_from_high_diff_pct": -5.28,
+      "avwap_from_low": 602.57,
+      "avwap_from_low_diff_pct": 2.15
     },
     {
       "symbol": "BF-B",
@@ -225,23 +242,6 @@
       "avwap_from_low_diff_pct": -2.43
     },
     {
-      "symbol": "DE",
-      "name": "Deere & Company",
-      "index": "S&P 500",
-      "last_close": 615.51,
-      "ma200": 617.39,
-      "pct_diff": -0.3,
-      "position": "below",
-      "week52_high": 719.5,
-      "week52_high_date": "2026-09-23",
-      "week52_low": 455.31,
-      "week52_low_date": "2026-01-02",
-      "avwap_from_high": 651.56,
-      "avwap_from_high_diff_pct": -5.53,
-      "avwap_from_low": 604.2,
-      "avwap_from_low_diff_pct": 1.87
-    },
-    {
       "symbol": "AFL",
       "name": "Aflac",
       "index": "S&P 500",
@@ -359,6 +359,23 @@
       "avwap_from_high_diff_pct": 0.51,
       "avwap_from_low": 335.53,
       "avwap_from_low_diff_pct": -0.75
+    },
+    {
+      "symbol": "BXP",
+      "name": "BXP, Inc.",
+      "index": "S&P 500",
+      "last_close": 60.77,
+      "ma200": 61.2,
+      "pct_diff": -0.71,
+      "position": "below",
+      "week52_high": 73.26,
+      "week52_high_date": "2026-07-29",
+      "week52_low": 47.45,
+      "week52_low_date": "2026-03-09",
+      "avwap_from_high": 63.12,
+      "avwap_from_high_diff_pct": -3.73,
+      "avwap_from_low": 59.98,
+      "avwap_from_low_diff_pct": 1.32
     },
     {
       "symbol": "TEL",
@@ -616,23 +633,6 @@
       "avwap_from_low_diff_pct": -2.42
     },
     {
-      "symbol": "ITW",
-      "name": "Illinois Tool Works",
-      "index": "S&P 500",
-      "last_close": 272.77,
-      "ma200": 269.38,
-      "pct_diff": 1.26,
-      "position": "above",
-      "week52_high": 299.98,
-      "week52_high_date": "2026-07-28",
-      "week52_low": 239.04,
-      "week52_low_date": "2026-06-01",
-      "avwap_from_high": 276.94,
-      "avwap_from_high_diff_pct": -1.51,
-      "avwap_from_low": 273.16,
-      "avwap_from_low_diff_pct": -0.14
-    },
-    {
       "symbol": "SYY",
       "name": "Sysco",
       "index": "S&P 500",
@@ -871,23 +871,6 @@
       "avwap_from_low_diff_pct": 3.04
     },
     {
-      "symbol": "MPWR",
-      "name": "Monolithic Power Systems",
-      "index": "Nasdaq-100 + S&P 500",
-      "last_close": 1383.47,
-      "ma200": 1361.18,
-      "pct_diff": 1.64,
-      "position": "above",
-      "week52_high": 1708.95,
-      "week52_high_date": "2026-05-26",
-      "week52_low": 901.81,
-      "week52_low_date": "2025-12-31",
-      "avwap_from_high": 1345.71,
-      "avwap_from_high_diff_pct": 2.81,
-      "avwap_from_low": 1314.0,
-      "avwap_from_low_diff_pct": 5.29
-    },
-    {
       "symbol": "INVH",
       "name": "Invitation Homes",
       "index": "S&P 500",
@@ -990,21 +973,21 @@
       "avwap_from_low_diff_pct": 1.06
     },
     {
-      "symbol": "BXP",
-      "name": "BXP, Inc.",
-      "index": "S&P 500",
-      "last_close": 60.77,
-      "ma200": 61.89,
-      "pct_diff": -1.81,
-      "position": "below",
-      "week52_high": 74.09,
-      "week52_high_date": "2026-07-29",
-      "week52_low": 47.99,
-      "week52_low_date": "2026-03-09",
-      "avwap_from_high": 63.83,
-      "avwap_from_high_diff_pct": -4.8,
-      "avwap_from_low": 60.65,
-      "avwap_from_low_diff_pct": 0.19
+      "symbol": "MPWR",
+      "name": "Monolithic Power Systems",
+      "index": "Nasdaq-100 + S&P 500",
+      "last_close": 1383.47,
+      "ma200": 1359.25,
+      "pct_diff": 1.78,
+      "position": "above",
+      "week52_high": 1706.52,
+      "week52_high_date": "2026-05-26",
+      "week52_low": 900.53,
+      "week52_low_date": "2025-12-31",
+      "avwap_from_high": 1343.8,
+      "avwap_from_high_diff_pct": 2.95,
+      "avwap_from_low": 1312.14,
+      "avwap_from_low_diff_pct": 5.44
     },
     {
       "symbol": "EQIX",
@@ -1020,7 +1003,7 @@
       "week52_low_date": "2026-01-05",
       "avwap_from_high": 1024.0,
       "avwap_from_high_diff_pct": 2.46,
-      "avwap_from_low": 994.87,
+      "avwap_from_low": 994.88,
       "avwap_from_low_diff_pct": 5.46
     },
     {
@@ -1039,6 +1022,23 @@
       "avwap_from_high_diff_pct": -0.71,
       "avwap_from_low": 58.78,
       "avwap_from_low_diff_pct": 2.75
+    },
+    {
+      "symbol": "ITW",
+      "name": "Illinois Tool Works",
+      "index": "S&P 500",
+      "last_close": 272.77,
+      "ma200": 267.72,
+      "pct_diff": 1.89,
+      "position": "above",
+      "week52_high": 298.11,
+      "week52_high_date": "2026-07-28",
+      "week52_low": 237.56,
+      "week52_low_date": "2026-06-01",
+      "avwap_from_high": 275.23,
+      "avwap_from_high_diff_pct": -0.89,
+      "avwap_from_low": 271.47,
+      "avwap_from_low_diff_pct": 0.48
     },
     {
       "symbol": "ZTS",
@@ -1412,7 +1412,7 @@
       "avwap_from_high": 59.86,
       "avwap_from_high_diff_pct": 6.91,
       "avwap_from_low": 59.04,
-      "avwap_from_low_diff_pct": 8.4
+      "avwap_from_low_diff_pct": 8.39
     },
     {
       "symbol": "AEP",
@@ -1432,38 +1432,21 @@
       "avwap_from_low_diff_pct": -1.62
     },
     {
-      "symbol": "VTR",
-      "name": "Ventas",
+      "symbol": "O",
+      "name": "Realty Income",
       "index": "S&P 500",
-      "last_close": 89.39,
-      "ma200": 87.31,
-      "pct_diff": 2.39,
-      "position": "above",
-      "week52_high": 100.99,
-      "week52_high_date": "2026-07-28",
-      "week52_low": 72.49,
-      "week52_low_date": "2026-01-08",
-      "avwap_from_high": 88.06,
-      "avwap_from_high_diff_pct": 1.51,
-      "avwap_from_low": 86.0,
-      "avwap_from_low_diff_pct": 3.94
-    },
-    {
-      "symbol": "MDLZ",
-      "name": "Mondelez International",
-      "index": "Nasdaq-100 + S&P 500",
-      "last_close": 62.79,
-      "ma200": 61.24,
-      "pct_diff": 2.54,
-      "position": "above",
-      "week52_high": 68.92,
-      "week52_high_date": "2026-11-16",
-      "week52_low": 49.9,
-      "week52_low_date": "2026-01-08",
-      "avwap_from_high": 65.13,
-      "avwap_from_high_diff_pct": -3.59,
-      "avwap_from_low": 60.17,
-      "avwap_from_low_diff_pct": 4.36
+      "last_close": 57.68,
+      "ma200": 59.17,
+      "pct_diff": -2.52,
+      "position": "below",
+      "week52_high": 65.33,
+      "week52_high_date": "2026-07-17",
+      "week52_low": 52.41,
+      "week52_low_date": "2026-10-08",
+      "avwap_from_high": 57.81,
+      "avwap_from_high_diff_pct": -0.23,
+      "avwap_from_low": 57.28,
+      "avwap_from_low_diff_pct": 0.69
     },
     {
       "symbol": "IFF",
@@ -1511,9 +1494,9 @@
       "week52_high_date": "2026-08-06",
       "week52_low": 183.39,
       "week52_low_date": "2026-10-23",
-      "avwap_from_high": 228.87,
+      "avwap_from_high": 228.88,
       "avwap_from_high_diff_pct": 4.62,
-      "avwap_from_low": 217.73,
+      "avwap_from_low": 217.74,
       "avwap_from_low_diff_pct": 9.97
     },
     {
@@ -1585,23 +1568,6 @@
       "avwap_from_low_diff_pct": 6.39
     },
     {
-      "symbol": "O",
-      "name": "Realty Income",
-      "index": "S&P 500",
-      "last_close": 57.68,
-      "ma200": 59.45,
-      "pct_diff": -2.97,
-      "position": "below",
-      "week52_high": 65.63,
-      "week52_high_date": "2026-07-17",
-      "week52_low": 52.66,
-      "week52_low_date": "2026-10-08",
-      "avwap_from_high": 58.08,
-      "avwap_from_high_diff_pct": -0.7,
-      "avwap_from_low": 57.55,
-      "avwap_from_low_diff_pct": 0.23
-    },
-    {
       "symbol": "TSLA",
       "name": "Tesla, Inc.",
       "index": "Nasdaq-100 + S&P 500",
@@ -1617,6 +1583,23 @@
       "avwap_from_high_diff_pct": 0.05,
       "avwap_from_low": 367.56,
       "avwap_from_low_diff_pct": 6.1
+    },
+    {
+      "symbol": "VTR",
+      "name": "Ventas",
+      "index": "S&P 500",
+      "last_close": 89.39,
+      "ma200": 86.81,
+      "pct_diff": 2.97,
+      "position": "above",
+      "week52_high": 100.42,
+      "week52_high_date": "2026-07-28",
+      "week52_low": 72.07,
+      "week52_low_date": "2026-01-08",
+      "avwap_from_high": 87.56,
+      "avwap_from_high_diff_pct": 2.09,
+      "avwap_from_low": 85.51,
+      "avwap_from_low_diff_pct": 4.54
     },
     {
       "symbol": "EXC",
@@ -1732,7 +1715,7 @@
       "week52_high_date": "2026-11-05",
       "week52_low": 903.01,
       "week52_low_date": "2026-03-12",
-      "avwap_from_high": 1133.82,
+      "avwap_from_high": 1133.8,
       "avwap_from_high_diff_pct": -2.58,
       "avwap_from_low": 1060.11,
       "avwap_from_low_diff_pct": 4.2
@@ -1942,21 +1925,21 @@
       "avwap_from_low_diff_pct": -6.04
     },
     {
-      "symbol": "HST",
-      "name": "Host Hotels & Resorts",
-      "index": "S&P 500",
-      "last_close": 23.48,
-      "ma200": 22.7,
-      "pct_diff": 3.44,
+      "symbol": "MDLZ",
+      "name": "Mondelez International",
+      "index": "Nasdaq-100 + S&P 500",
+      "last_close": 62.79,
+      "ma200": 60.74,
+      "pct_diff": 3.38,
       "position": "above",
-      "week52_high": 26.21,
-      "week52_high_date": "2026-12-09",
-      "week52_low": 16.65,
-      "week52_low_date": "2026-01-02",
-      "avwap_from_high": 24.31,
-      "avwap_from_high_diff_pct": -3.41,
-      "avwap_from_low": 21.74,
-      "avwap_from_low_diff_pct": 8.01
+      "week52_high": 68.35,
+      "week52_high_date": "2026-11-16",
+      "week52_low": 49.49,
+      "week52_low_date": "2026-01-08",
+      "avwap_from_high": 64.6,
+      "avwap_from_high_diff_pct": -2.8,
+      "avwap_from_low": 59.67,
+      "avwap_from_low_diff_pct": 5.22
     },
     {
       "symbol": "NSC",
@@ -1991,6 +1974,23 @@
       "avwap_from_high_diff_pct": 3.62,
       "avwap_from_low": 36.08,
       "avwap_from_low_diff_pct": 3.42
+    },
+    {
+      "symbol": "STLD",
+      "name": "Steel Dynamics",
+      "index": "S&P 500",
+      "last_close": 222.26,
+      "ma200": 230.26,
+      "pct_diff": -3.47,
+      "position": "below",
+      "week52_high": 286.72,
+      "week52_high_date": "2026-06-15",
+      "week52_low": 160.53,
+      "week52_low_date": "2026-03-19",
+      "avwap_from_high": 234.86,
+      "avwap_from_high_diff_pct": -5.37,
+      "avwap_from_low": 229.77,
+      "avwap_from_low_diff_pct": -3.27
     },
     {
       "symbol": "VMRK",
@@ -2074,7 +2074,7 @@
       "week52_low_date": "2026-10-08",
       "avwap_from_high": 286.1,
       "avwap_from_high_diff_pct": -4.4,
-      "avwap_from_low": 259.83,
+      "avwap_from_low": 259.84,
       "avwap_from_low_diff_pct": 5.26
     },
     {
@@ -2129,23 +2129,6 @@
       "avwap_from_low_diff_pct": -0.05
     },
     {
-      "symbol": "STLD",
-      "name": "Steel Dynamics",
-      "index": "S&P 500",
-      "last_close": 222.26,
-      "ma200": 230.8,
-      "pct_diff": -3.7,
-      "position": "below",
-      "week52_high": 287.4,
-      "week52_high_date": "2026-06-15",
-      "week52_low": 160.91,
-      "week52_low_date": "2026-03-19",
-      "avwap_from_high": 235.43,
-      "avwap_from_high_diff_pct": -5.59,
-      "avwap_from_low": 230.32,
-      "avwap_from_low_diff_pct": -3.5
-    },
-    {
       "symbol": "BNY",
       "name": "BNY Mellon",
       "index": "S&P 500",
@@ -2174,7 +2157,7 @@
       "week52_high_date": "2026-11-05",
       "week52_low": 246.76,
       "week52_low_date": "2026-01-05",
-      "avwap_from_high": 328.76,
+      "avwap_from_high": 328.75,
       "avwap_from_high_diff_pct": -3.71,
       "avwap_from_low": 298.38,
       "avwap_from_low_diff_pct": 6.09
@@ -2228,7 +2211,7 @@
       "avwap_from_high": 181.65,
       "avwap_from_high_diff_pct": -4.61,
       "avwap_from_low": 179.72,
-      "avwap_from_low_diff_pct": -3.59
+      "avwap_from_low_diff_pct": -3.58
     },
     {
       "symbol": "ECHO",
@@ -2362,7 +2345,7 @@
       "week52_low": 14.87,
       "week52_low_date": "2026-01-02",
       "avwap_from_high": 19.94,
-      "avwap_from_high_diff_pct": 0.69,
+      "avwap_from_high_diff_pct": 0.68,
       "avwap_from_low": 18.3,
       "avwap_from_low_diff_pct": 9.72
     },
@@ -2498,7 +2481,7 @@
       "week52_low": 142.74,
       "week52_low_date": "2026-10-28",
       "avwap_from_high": 178.2,
-      "avwap_from_high_diff_pct": -5.27,
+      "avwap_from_high_diff_pct": -5.26,
       "avwap_from_low": 162.75,
       "avwap_from_low_diff_pct": 3.73
     },
